@@ -1,0 +1,5 @@
+.env
+.venv312/
+.idea/
+base_vecteurs/
+__pycache__/
