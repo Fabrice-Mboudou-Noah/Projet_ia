@@ -76,11 +76,8 @@ QUESTION :
         messages=[{"role": "user", "content": prompt}]
     )
 
-    print(reponse.choices[0].message)
+    return reponse.choices[0].message.content
 
 # --- Exécution ---
 mes_chunks = decoupage_fichier("data")
 indexer_documents(mes_chunks)
-
-# On appelle poser_question (et non plus rechercher_cours)
-poser_question("le python existe ?")
